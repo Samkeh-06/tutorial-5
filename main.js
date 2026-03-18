@@ -56,6 +56,6 @@ document.getElementById("submit").addEventListener("click",function(){
 
 
     
-    document.getElementById("task").value="";
+    document.getElementById("input").value="";
 })
 
